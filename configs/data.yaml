@@ -1,0 +1,11 @@
+tickers:
+  - SPY
+  - QQQ
+  - IWM
+  - TLT
+  - GLD
+  - USO
+
+start_date: "2015-01-01"
+end_date: null
+interval: "1d"
